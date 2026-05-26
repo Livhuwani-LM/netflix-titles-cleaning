@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Netflix Titles Data Cleaning Project
 
 ## Overview
@@ -26,3 +27,7 @@ This project cleans the Netflix Titles dataset using Python and Pandas.
 - Python 3.14
 - Pandas
 - OpenPyXL
+=======
+# netflix-titles-cleaning
+Data cleaning project for Netflix Titles dataset
+>>>>>>> b1b65a8595bc5fc65eb72f3222bafeeab5182f85
